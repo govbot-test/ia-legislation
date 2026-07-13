@@ -1,0 +1,178 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "HR 112",
+  "title": "A resolution recognizing the 150th anniversary of the establishment of the University of Northern Iowa.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [
+    "colleges and universities",
+    "resolutions",
+    "resolutions-honorary",
+    "university of northern iowa"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ia-2025_2026-hr112"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Resolution filed, laid over under Rule 25. H.J. 03/19.",
+      "date": "2026-03-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-13T06:02:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "WULF",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"WULF\"}",
+      "organization_id": null
+    },
+    {
+      "name": "KRESSIG",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"KRESSIG\"}",
+      "organization_id": null
+    },
+    {
+      "name": "WILZ",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"WILZ\"}",
+      "organization_id": null
+    },
+    {
+      "name": "BROWN-POWERS",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"BROWN-POWERS\"}",
+      "organization_id": null
+    },
+    {
+      "name": "JACOBY",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"JACOBY\"}",
+      "organization_id": null
+    },
+    {
+      "name": "WESSEL-KROESCHELL",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"WESSEL-KROESCHELL\"}",
+      "organization_id": null
+    },
+    {
+      "name": "SITZMANN",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"SITZMANN\"}",
+      "organization_id": null
+    },
+    {
+      "name": "NORDMAN",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"NORDMAN\"}",
+      "organization_id": null
+    },
+    {
+      "name": "C. JOHNSON",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"C. JOHNSON\"}",
+      "organization_id": null
+    },
+    {
+      "name": "MEGGERS",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"MEGGERS\"}",
+      "organization_id": null
+    },
+    {
+      "name": "B. MEYER",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"B. MEYER\"}",
+      "organization_id": null
+    },
+    {
+      "name": "GJERDE",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"GJERDE\"}",
+      "organization_id": null
+    },
+    {
+      "name": "GRASSLEY",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"GRASSLEY\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://www.legis.iowa.gov/docs/publications/LGI/91/attachments/HR112.html",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.legis.iowa.gov/docs/publications/LGI/91/HR112.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HR 112&ga=91",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ia/government",
+    "name": "Iowa",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ia"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-13T06:02:53Z"
+  }
+}

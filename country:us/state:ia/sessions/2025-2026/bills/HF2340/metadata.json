@@ -1,0 +1,101 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "HF 2340",
+  "title": "A bill for an act relating to agriculture, including by providing for the powers and duties of the department of agriculture and land stewardship, including the promotion and regulation of commodities and products; the regulation of the transportation of agricultural commodities; the use of agricultural land; and taxation, including property taxes, excise and sales taxes, and income taxes; making penalties applicable; and including effective date and applicability provisions.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "agricultural land",
+    "agriculture",
+    "agriculture and land stewardship department",
+    "choose iowa promotional program",
+    "commodities",
+    "excise taxes",
+    "farming",
+    "grain dealers",
+    "implements of husbandry",
+    "income taxes",
+    "motor vehicles",
+    "property taxes",
+    "real property",
+    "renewable fuel infrastructure board",
+    "sales taxes",
+    "storage tanks",
+    "tax exemptions",
+    "taxation",
+    "tourism",
+    "transportation",
+    "transportation department",
+    "weight and measurement"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ia-2025_2026-hf2340"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced, referred to Ways and Means.",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-13T06:02:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "COMMITTEE ON AGRICULTURE",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"COMMITTEE ON AGRICULTURE\"}"
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://www.legis.iowa.gov/docs/publications/LGI/91/attachments/HF2340.html",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.legis.iowa.gov/docs/publications/LGI/91/HF2340.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF 2340&ga=91",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ia/government",
+    "name": "Iowa",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ia"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-13T06:02:53Z"
+  }
+}

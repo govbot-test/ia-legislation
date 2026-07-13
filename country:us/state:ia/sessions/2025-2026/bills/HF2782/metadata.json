@@ -1,0 +1,104 @@
+{
+  "legislative_session": "2025-2026",
+  "identifier": "HF 2782",
+  "title": "A bill for an act relating to and making appropriations to the department of veterans affairs and the department of health and human services, including aging and disability services, behavioral health, public health, and community access and eligibility; the medical assistance program, state supplementary assistance, Hawki, and other health-related programs; family well-being and protection; state-operated specialty care; administration and compliance; transfers, cash flow, and nonreversions; report on nonreversion of moneys; more options for maternal support program; reimbursement rates review; mental diseases exclusion waiver; full-time equivalent dashboard; comprehensive family support program; federal community mental health services block grant; behavioral health expenditure report; opioid settlement fund; emergency rules; graduate medical education; and special population nursing facilities; and including effective date and retroactive applicability provisions.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "appropriations",
+    "block grants",
+    "children",
+    "disabilities",
+    "families",
+    "health",
+    "health and human services department",
+    "juvenile justice",
+    "maternity",
+    "medical assistance",
+    "mental health",
+    "narcotics",
+    "older persons",
+    "substance use disorder",
+    "supplementary assistance",
+    "veterans affairs department"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ia-2025_2026-hf2782"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduced, placed on Appropriations calendar. H.J. 04/21.",
+      "date": "2026-04-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-13T06:02:53Z"
+      }
+    },
+    {
+      "description": "NOBA: House Full Approps",
+      "date": "2026-04-21",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-13T06:02:53Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "COMMITTEE ON APPROPRIATIONS",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"COMMITTEE ON APPROPRIATIONS\"}"
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://www.legis.iowa.gov/docs/publications/LGI/91/attachments/HF2782.html",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://www.legis.iowa.gov/docs/publications/LGI/91/HF2782.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF 2782&ga=91",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ia/government",
+    "name": "Iowa",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ia"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-13T06:02:53Z"
+  }
+}
