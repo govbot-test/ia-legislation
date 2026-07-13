@@ -29,7 +29,7 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:52Z"
+        "log_file_created": "2026-07-13T14:31:05Z"
       }
     }
   ],
@@ -93,11 +93,6 @@
     "division_id": "ocd-division/country:us/state:ia"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-13T06:02:52Z",
-<<<<<<< HEAD
-    "text_extraction_latest_update": "2026-07-13T11:59:23.469688Z"
-=======
-    "text_extraction_latest_update": "2026-07-13T11:34:15.564611Z"
->>>>>>> 83058a1449d3e3a208fb8a87ebf0a534a8c1b7cf
+    "logs_latest_update": "2026-07-13T14:31:05Z"
   }
 }

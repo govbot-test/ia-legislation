@@ -33,7 +33,7 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -45,7 +45,7 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -55,7 +55,7 @@
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -67,7 +67,7 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -79,7 +79,7 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -92,7 +92,7 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -102,7 +102,7 @@
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -114,7 +114,7 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -124,7 +124,7 @@
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -134,7 +134,7 @@
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -146,7 +146,7 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     },
     {
@@ -156,7 +156,7 @@
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-13T06:02:54Z"
+        "log_file_created": "2026-07-13T14:31:06Z"
       }
     }
   ],
@@ -267,11 +267,6 @@
     "division_id": "ocd-division/country:us/state:ia"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-13T06:02:54Z",
-<<<<<<< HEAD
-    "text_extraction_latest_update": "2026-07-13T11:52:47.285499Z"
-=======
-    "text_extraction_latest_update": "2026-07-13T11:27:29.245680Z"
->>>>>>> 83058a1449d3e3a208fb8a87ebf0a534a8c1b7cf
+    "logs_latest_update": "2026-07-13T14:31:06Z"
   }
 }
