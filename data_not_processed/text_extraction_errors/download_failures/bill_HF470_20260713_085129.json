@@ -1,0 +1,12 @@
+{
+  "bill_id": "HF 470",
+  "error_type": "download",
+  "error_message": "Failed to download content from text/html",
+  "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/HF470.html",
+  "metadata_file": "/home/runner/work/ia-legislation/ia-legislation/country:us/state:ia/sessions/2025-2026/bills/HF470/metadata.json",
+  "timestamp": "2026-07-13T08:51:29.490922",
+  "additional_info": {
+    "media_type": "text/html",
+    "item_note": "Enrolled with Governor's Action"
+  }
+}
